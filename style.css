@@ -1,0 +1,303 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Noto Sans Display", sans-serif;
+}
+
+nav{
+    margin-left: 100px;
+    display: flex;
+    justify-content: space-between;
+}  
+nav ul{
+    display: flex;
+    gap: 45px;
+    margin-right: 20px;
+    align-items: center;
+    list-style: none;
+}
+nav a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: larger;
+}
+nav a:hover{
+    color: red;
+    text-decoration: underline;
+}
+#home{
+    margin-left: 100px;
+    margin-top: 200px;
+    position: relative;
+}
+.home-contents h1{
+    font-family: "Allura", cursive;
+    font-size: 72px;
+    margin-bottom: 15px;
+    
+}
+.home-contents{
+    width: 35%;
+}
+.home-contents p{
+    font-weight: bold;
+    text-align: justify;
+    margin-bottom: 15px;
+}
+.home-contents a{
+    background-color: black;
+    padding: 10px;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+
+}
+.home-images{
+    width: 60%;
+    position: absolute;
+    right: 0;
+    height: 75vh;
+    top: -180px;
+    
+}
+.groupimg{
+    position: absolute;
+    height: 100%;
+    top: 0;
+    left: 0;
+    transition: left 3s,top 2s;
+}
+.home-images:hover #shape{
+    top: -170px;
+
+}
+.home-images:hover #girl{
+    left: 200px;
+}
+#about{
+    margin-top: 340px;
+    margin-left: 100px;
+}
+.main-head{
+    text-align: center;
+}
+.side-head{
+    text-align: center;
+    color: green;
+}
+.about-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 80px;
+    align-items: center;
+}
+.about-image img{
+    width:75%
+}
+.about-contents p{
+    font-weight: bold;
+    line-height: 1.5;
+    text-align: left;
+}
+.about-contents ul{
+    list-style: none;
+    margin-top: 10px;
+}
+.about-contents li{
+    font-weight: bold;
+    margin-top: 7px;
+}
+#skills{
+    margin-top: 10px;
+    margin-left: 100px;
+}
+.skills-container{
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 100px;
+    align-items: center;
+}
+.html-chart{
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+.black-bar{
+    background-color: black;
+    height: 8px;
+    width: 100%;
+    border-radius: 8px;
+    position: absolute;
+    top: 35px;
+}
+.html-bar{
+    background-color: orange;
+    height: 8px;
+
+    width: 89%;
+    border-radius: 8px;
+    position: absolute;
+    top: 35px;
+}
+.css-chart{
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+.black-bar2{ 
+     background-color: black;
+    height: 8px;
+    width: 100%;
+    border-radius: 8px;
+    position: absolute;
+    top: 35px;
+}
+.css-bar{
+    background-color: orange;
+    height: 8px;
+
+    width: 82%;
+    border-radius: 8px;
+    position: absolute;
+    top: 35px;
+}
+.js-chart{
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+.black-bar3{
+     background-color: black;
+    height: 8px;
+    width: 100%;
+    border-radius: 8px;
+    position: absolute;
+    top: 35px;
+
+}
+.js-bar{
+    background-color: orange;
+    height: 8px;
+
+    width: 79%;
+    border-radius: 8px;
+    position: absolute;
+    top: 35px;
+}
+.react-chart{
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+.black-bar4{
+      background-color: black;
+    height: 8px;
+    width: 100%;
+    border-radius: 8px;
+    position: absolute;
+    top: 35px;
+}
+.react-bar{
+    background-color: orange;
+    height: 8px;
+
+    width: 85%;
+    border-radius: 8px;
+    position: absolute;
+    top: 35px;
+}
+.parent-container{
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+
+}
+.icon-container a{
+    font-size: 40px;
+    color: black;
+}
+.icon-container{
+    padding: 15px;
+    border-radius: 50%;
+}
+.icon-container:hover{
+    background-image: linear-gradient(to bottom,red,yellow);
+    /* animation-name: myanimation;
+    animation-duration: 4s; */
+
+}
+.icon-container i:hover {
+    color: white;
+    animation-name: myanimation;
+    animation-duration: 4s;
+    
+}
+@keyframes myanimation{
+    0%{
+        transform: rotate(30deg);
+    }
+    25%{transform: rotate(-30deg);}
+    50%{transform: rotate(30deg);}
+    75%{transform: rotate(-30deg);}
+    100%{transform: rotate(30deg);}
+}
+html{
+    scroll-behavior: smooth;
+}
+::-webkit-scrollbar{
+    width: 8px;
+}
+::-webkit-scrollbar-thumb{
+    background-color: orange;
+    border-radius: 10px;
+}
+::-webkit-scrollbar-track{
+    background-color: azure;
+}
+@keyframes html{
+    from{background-color:orange;width: 0%;}
+    to{background-color: orange;width: 89%;}
+}
+@keyframes css{
+    from{background-color:orange;width: 0%;}
+    to{background-color: orange;width: 82%;}
+
+}
+@keyframes js{
+    from{background-color:orange;width: 0%;}
+    to{background-color: orange;width: 79%;}
+}
+@keyframes react{
+    from{background-color:orange;width: 0%;}
+    to{background-color: orange;width: 85%;}
+}
+.html-bar{
+    animation-name: html;
+    animation-duration: 3s;
+}
+.css-bar{
+    animation-name: css;
+    animation-duration: 3s;
+}
+.js-bar{
+    animation-name: js;
+    animation-duration: 3s;
+}
+.react-bar{
+    animation-name: react;
+    animation-duration: 3s;
+}
+@keyframes button{
+    from{background-color: white; width: 0px;}
+    to{background-color: black; width: 90px;}
+}
+
+#home a{
+    animation-name: button;
+    animation-duration: 4s;
+
+}
